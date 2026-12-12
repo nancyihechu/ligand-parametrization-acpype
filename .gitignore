@@ -1,0 +1,27 @@
+# ACPYPE working directories and intermediates
+*.acpype/
+ANTECHAMBER*
+ATOMTYPE.INF
+NEWPDB.PDB
+PREP.INF
+sqm.in
+sqm.out
+sqm.pdb
+*.mdcrd
+*.inpcrd
+*.prmtop
+*.frcmod
+*.lib
+
+# Do not commit a local copy of ACPYPE. It is GPL-3.0 and installs from
+# conda-forge; see the licence note in README.md.
+acpype.py
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# OS
+.DS_Store
